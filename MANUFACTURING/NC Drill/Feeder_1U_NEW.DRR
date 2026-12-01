@@ -1,0 +1,17 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Feeder_1U_NEW.PcbDoc   02.12.2026  0:32:51
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : TOP to BOTTOM
+ASCII Plated RoundHoles File : Feeder_1U_NEW-Plated.TXT
+ASCII Non-Plated RoundHoles File : Feeder_1U_NEW-NonPlated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.3mm (12mil)                                             Round             177       PTH        827.17mm (32.57inch)
+T2      0.9mm (35mil)                                             Round             6         PTH        12.70mm (0.50inch)
+T3      0.5mm (20mil)                                             Round             6         NPTH       29.63mm (1.17inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              189
+
+Total Processing Time (hh:mm:ss) : 00:00:00

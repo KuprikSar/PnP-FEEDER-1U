@@ -1,0 +1,11 @@
+Output: Generates pick and place files
+Type  : Pick Place
+From  : Variant [DEFAULT] of PCB Document [Feeder_1U_NEW.PcbDoc]
+   Generated File[Pick Place for Feeder_1U_NEW(DEFAULT).txt]
+   Generated File[Pick Place for Feeder_1U_NEW(DEFAULT).csv]
+
+
+Files Generated   : 2
+Documents Printed : 0
+
+Finished Output Generation At 0:32:53 On 02.12.2026
